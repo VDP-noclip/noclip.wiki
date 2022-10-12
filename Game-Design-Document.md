@@ -1,53 +1,71 @@
 # Game Design Document
 
+Welcome to the official NoClip's Design Document!
 
-## Overview and vision statement
+## Introduction and vision
 ---
->### Vision
-> Write the vision here
----
->### Game logline
+>>### Vision
+> - Write the vision here
+<br/><br/>
+>
+>>### Game logline
+><br/><br/>
+>
+>>### Gameplay synopsis
+><br/><br/>
+>
+>>### Target audience
+><br/><br/>
+>
+>>### Platforms
+> - PC
+><br/><br/>
 
----
->### Gameplay synopsis
----
-## Audience and platform
----
-### Target audience
----
-### Platforms
-PC
 ---
 ## Gameplay
+>>### Overview
+>- _Core gameplay description_.
+<br/><br/>
+>
+>>### Controls
+> - _How the player should interact with the environment_.
+<br/><br/>
+>
+>>### Interfaces
+>- _Wireframes and interface function description_.
+<br/><br/>
+>
+>>### Rules
+>- _With a prototype, rules become easier to describe_.
+<br/><br/>
+>
+>>### Winning conditions
+>- _What should the player do? How should he pass each level?_
+<br/><br/>
+>
+>>### Levels
+>- _Each level design should be laid out here_.
+<br/><br/>
+>
+>>### Flowchart
+>- _Shows all areas and screens needed_.
+<br/><br/>
+>
+>>### Editor
+<br/><br/>
 ---
-### Overview
-describes the core gameplay
 <br/><br/>
-### Gameplay description
-tells how the game functions
+## Worldbuilding 
+>>### Characters (if needed)
+>- _..._
 <br/><br/>
-### Controls
+>
+>>### Story (if needed)
+>- _..._
 <br/><br/>
-### Interfaces
-wireframes and descriptions of how each interface functions
+>
+>>### World (if needed)
+>- _..._
 <br/><br/>
-### Rules
-if there is a prototype the description of the rules is much easier.
-<br/><br/>
-### Winning conditions
-<br/><br/>
-### Levels
-the design of each level should be laid out here.
-<br/><br/>
-### Flowchart
-create a flowchart showing all the areas and screens needed
-<br/><br/>
-### Editor
-<br/><br/><br/>
-## Characters (it's needed?)
-<br/><br/>
-## Story (it's needed?)
-<br/><br/>
-## World (it's needed?)
-<br/><br/>
+
 ## Media list

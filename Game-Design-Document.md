@@ -9,7 +9,7 @@ In each section you'll find useful informations about our goal, our current prog
 <br/><br/>
 ## Introduction and vision
 >>### Vision
-> - Write the vision here
+> - ...
 <br/><br/>
 >
 >>### Game logline
@@ -25,7 +25,7 @@ In each section you'll find useful informations about our goal, our current prog
 ><br/><br/>
 > 
 >>### Platforms
-> - PC
+> - _PC_
 
 <br/><br/>
 

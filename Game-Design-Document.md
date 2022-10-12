@@ -14,8 +14,9 @@
 ## Audience and platform
 ---
 ### Target audience
+---
 ### Platforms
-
+PC
 ---
 ## Gameplay
 ---

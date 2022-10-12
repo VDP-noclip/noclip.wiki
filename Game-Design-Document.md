@@ -50,7 +50,7 @@ In each section you'll find useful informations about our goal, our current prog
 <br/><br/>
 >
 >>### Winning conditions
->- _What should the player do? How should he pass each level?_
+>- _What should the player do? How should he complete each level?_
 <br/><br/>
 >
 >>### Levels

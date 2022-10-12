@@ -1,7 +1,8 @@
-# Git
+# Git Commands
 
-## Introduction
-Git is a versioning tool
+It is useful to know the git commands from the terminal. Sometimes it is faster to work with a terminal, and sometimes the terminal is the only solution!
+
+However, one can rely one more user friendly tools (like the ones listed at the bottom of the page) or directly on Rider, which offers a very intuitive and complete interface to git.
 
 ## Basic Git commands
 
@@ -36,9 +37,13 @@ Git is a versioning tool
 - **git merge** is used to merge a branch into the active one.\
 ``git merge <branch-name>``
 
-## Useful tool for beginners
+## Useful tools for beginners (but not only!)
 
-1. [VSCode](https://code.visualstudio.com/) 
+1. [VSCode](https://code.visualstudio.com/). A generic IDE. If you add the following extensions it becomes useful also to manage git:
 
-2. VSCode extensions:
-    1. [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) extension
+    a. [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) extension
+
+    b. [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
+
+2. [SourceTree](https://www.sourcetreeapp.com/). It allows you to inspect the history, manage branches, pull, push, amend commits, etc...
+

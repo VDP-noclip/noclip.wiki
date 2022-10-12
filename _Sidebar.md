@@ -1,0 +1,6 @@
+- [Home](https://github.com/VDP-noclip/noclip/wiki)
+- [Game design document](https://github.com/VDP-noclip/noclip/wiki/Game-Design-Document)
+- [Git](https://github.com/VDP-noclip/noclip/wiki/Git)
+  - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)
+  - [Git commands](https://github.com/VDP-noclip/noclip/wiki/Git-Commands)
+  - [Git policies](https://github.com/VDP-noclip/noclip/wiki/Git-policies)

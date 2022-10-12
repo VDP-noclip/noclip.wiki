@@ -1,9 +1,3 @@
-# Homepage of NoClip VDP Project
+Thanks for visiting our project! 
 
-This page collects all the main document of this project:
-
-- [Game Design Document](https://github.com/VDP-noclip/noclip/wiki/Game-Design-Document)
-
-- [Git Policy](https://github.com/VDP-noclip/noclip/wiki/Git-Policy)
-
-- [MoMs]() 
+This wiki collects all the main documents of this project. Use the sidebar to navigate our wiki.

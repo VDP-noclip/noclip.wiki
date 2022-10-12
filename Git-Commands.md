@@ -1,8 +1,6 @@
-# Git Commands
-
 It is useful to know the git commands from the terminal. Sometimes it is faster to work with a terminal, and sometimes the terminal is the only solution!
 
-However, one can rely one more user friendly tools (like the ones listed at the bottom of the page) or directly on Rider, which offers a very intuitive and complete interface to git.
+However, one can rely on more user-friendly tools (like the ones listed at the bottom of the page) or directly on Rider, which offers a very intuitive and complete interface to git.
 
 ## Basic Git commands
 

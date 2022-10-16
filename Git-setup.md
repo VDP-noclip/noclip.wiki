@@ -20,10 +20,10 @@ Some remarks:
 
 You can follow any guide online, like this [one from GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). But basically, the steps are:
 
-a. Open a terminal (if you are on Windows, you can use Git bash that you have installed in the previous step, otherwise you might need to install manually `open-ssh`)
-b. Type `ssh-keygen -t ed25519 -C "your_email@example.com"`
-c. When you're prompted to "Enter a file in which to save the key", you can press Enter to accept the default file location.
-d. Then, you will be asked to type a passphrase. You can leave it empty, so you don't need to type it every time you use git!
+1. Open a terminal (if you are on Windows, you can use Git bash that you have installed in the previous step, otherwise you might need to install manually `open-ssh`)
+2. Type `ssh-keygen -t ed25519 -C "your_email@example.com"`
+3. When you're prompted to "Enter a file in which to save the key", you can press Enter to accept the default file location.
+4. Then, you will be asked to type a passphrase. You can leave it empty, so you don't need to type it every time you use git!
 
 ### 2. Add it to git
 

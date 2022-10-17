@@ -68,15 +68,15 @@ In each section you'll find useful informations about our goal, our current prog
 ***
 <br/><br/>
 ## Worldbuilding 
->>### Characters (if needed)
+>>### Characters
 >- _..._
 <br/><br/>
 >
->>### Story (if needed)
+>>### Narrative
 >- _..._
 <br/><br/>
 >
->>### World (if needed)
+>>### World
 >- _..._
 
 <br/><br/>

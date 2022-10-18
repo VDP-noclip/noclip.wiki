@@ -13,9 +13,6 @@ With a prototype, rules become easier to describe.
 # Winning conditions
 What should the player do? How should he complete each level?
 
-# Levels
-Each level design should be laid out here.
-
 # Flowchart
 Shows all areas and screens needed.
 

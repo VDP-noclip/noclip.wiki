@@ -3,6 +3,7 @@
   - [Introduction and vision](https://github.com/VDP-noclip/noclip/wiki/Introduction-and-vision)
   - [Worldplay](https://github.com/VDP-noclip/noclip/wiki/Worldplay)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
+    - [Levels](https://github.com/VDP-noclip/noclip/wiki/Levels)
   - [Code](https://github.com/VDP-noclip/noclip/wiki/Code-and-Unity-elements)
 - [Git](https://github.com/VDP-noclip/noclip/wiki/Git)
   - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)

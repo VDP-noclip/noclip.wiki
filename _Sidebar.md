@@ -1,4 +1,7 @@
 - [Home](https://github.com/VDP-noclip/noclip/wiki)
+  - [Introduction and vision](https://github.com/VDP-noclip/noclip/wiki/Introduction-and-vision)
+  - [Worldplay](https://github.com/VDP-noclip/noclip/wiki/Worldplay)
+  - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
 - [Game design document](https://github.com/VDP-noclip/noclip/wiki/Game-Design-Document)
 - [Git](https://github.com/VDP-noclip/noclip/wiki/Git)
   - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)

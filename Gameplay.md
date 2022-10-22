@@ -2,7 +2,11 @@
 Core gameplay description.
 
 # Controls
-How the player should interact with the environment.
+* WASD: movement
+* mouse: view
+* space: jump
+* ctrl: crouch
+* E: noclip
 
 # Interfaces
 Wireframes and interface function description.
@@ -11,7 +15,7 @@ Wireframes and interface function description.
 With a prototype, rules become easier to describe.
 
 # Winning conditions
-What should the player do? How should he complete each level?
+In order to complete each level, the player has to reach a specific point.
 
 # Flowchart
 Shows all areas and screens needed.

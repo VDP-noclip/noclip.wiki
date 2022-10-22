@@ -15,4 +15,4 @@ The goal of each level is to get to an unreachable place (e.g., a suspended plat
 # Target audience
 
 ## Platforms
-PC
+PC (Windows)

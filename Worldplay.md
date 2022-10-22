@@ -1,5 +1,0 @@
-# Characters
-
-# Narrative
-
-# World

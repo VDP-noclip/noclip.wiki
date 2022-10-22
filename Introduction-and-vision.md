@@ -4,6 +4,12 @@ But what if you could access all there is in the game world? NOCLIP is an experi
 
 Tags: experimental, first-person, puzzle, platformer.
 
+Key features:
+* NoclipMode
+* unconventional level design
+* memory skills
+* meta-narrative
+
 
 # Game logline
 

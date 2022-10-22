@@ -1,7 +1,7 @@
 - [Home](https://github.com/VDP-noclip/noclip/wiki)
 - [Game design document](https://github.com/VDP-noclip/noclip/wiki/Game-Design-Document)
   - [Introduction and vision](https://github.com/VDP-noclip/noclip/wiki/Introduction-and-vision)
-  - [Worldplay](https://github.com/VDP-noclip/noclip/wiki/Worldplay)
+  - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
     - [Levels](https://github.com/VDP-noclip/noclip/wiki/Levels)
   - [Code](https://github.com/VDP-noclip/noclip/wiki/Code-and-Unity-elements)

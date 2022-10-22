@@ -1,6 +1,6 @@
 # Vision
 Videogames are usually focused on the player's interaction limits: the places you can't reach, the doors you can't open, the objects you can't use.
-But what if you could access all there is in the game world? NOCLIP is 
+But what if you could access all there is in the game world? NOCLIP is an experimental game in which you don’t solve the levels by interacting with the world, but by acquiring more and more knowledge about it.
 
 
 # Game logline

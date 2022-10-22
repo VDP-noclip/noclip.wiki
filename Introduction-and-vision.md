@@ -1,6 +1,6 @@
 # Vision
 Videogames are usually focused on the player's interaction limits: the places you can't reach, the doors you can't open, the objects you can't use.
-But what if
+But what if you could access all there is in the game world? NOCLIP is 
 
 
 # Game logline

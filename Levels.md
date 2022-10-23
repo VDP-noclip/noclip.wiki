@@ -1,5 +1,4 @@
-The game is made of levels.
-
+The game is made of levels.\
 Every level has a savepoint at the beginning.
 
 Every level is made of puzzles.

@@ -1,6 +1,16 @@
 # Overview
 Core gameplay description.
 
+# Movement
+Reality:
+* walk
+* jump
+* sprint
+* crouch (?)
+
+Noclip:
+* move freely in x, y and z axis
+
 # Controls
 * WASD: movement
 * mouse: view

@@ -13,7 +13,7 @@ Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
 # Area_1
 Basic movement tutorial
-## Puzzle 1_01
+## Puzzle_1_01
 # Interlude_1
 # Area_2
 # Interlude_2

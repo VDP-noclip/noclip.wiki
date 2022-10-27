@@ -31,3 +31,4 @@ The goal of each level is to get to an unreachable place (e.g., a suspended plat
 
 ## Platforms
 PC (Windows)
+## Market analysis

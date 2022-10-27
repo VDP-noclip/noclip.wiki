@@ -11,7 +11,7 @@ If you are in NoclipMode and don't return in time to your body, it's game over. 
 Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.
 Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
-## Area_1
+## * Area_1
 Basic movement tutorial
 ### Puzzle_1_01
 ## Interlude_1

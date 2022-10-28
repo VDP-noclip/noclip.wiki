@@ -2,7 +2,7 @@
 Core gameplay description.  
 
 # Interfaces
-Wireframes and interface function description. \ /
+Wireframes and interface function description.
 
 # Rules
 With a prototype, rules become easier to describe.  

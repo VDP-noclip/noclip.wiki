@@ -7,7 +7,7 @@
   - [UI and controls](https://github.com/VDP-noclip/noclip/wiki/UI-and-controls)
   - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
   - [Sound and music](https://github.com/VDP-noclip/noclip/wiki/Sound-and-music)
-  - [Code](https://github.com/VDP-noclip/noclip/wiki/Code-and-Unity-elements)
+  - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
 - [Git](https://github.com/VDP-noclip/noclip/wiki/Git)
   - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)
   - [Git commands](https://github.com/VDP-noclip/noclip/wiki/Git-Commands)

@@ -1,4 +1,6 @@
-In this page, we will describe some of our main components and the structure of the Unity project.
+> In this page, we will describe some of our main components and the structure of the Unity project.
+
+# Code
 
 # TODO
 Report this figma image in the Wiki as soon as we have finalized the decisions.

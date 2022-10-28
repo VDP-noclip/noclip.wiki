@@ -4,7 +4,7 @@
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
   - [Levels](https://github.com/VDP-noclip/noclip/wiki/Levels)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
-  - [GUI and aesthetics](https://github.com/VDP-noclip/noclip/wiki/GUI-and-aesthetics)
+  - [UI and controls](https://github.com/VDP-noclip/noclip/wiki/UI and controls)
   - [Sound and music](https://github.com/VDP-noclip/noclip/wiki/Sound-and-music)
   - [Code](https://github.com/VDP-noclip/noclip/wiki/Code-and-Unity-elements)
 - [Git](https://github.com/VDP-noclip/noclip/wiki/Git)

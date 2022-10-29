@@ -1,11 +1,14 @@
 # Game mechanics
 > Core gameplay description.
 
-|Phase 1|Phase 2|
-|---|---|
-|_NoclipMode_|_RealityMode_|
-|study the level|reach the goal|
-|search for invisible platforms or fake walls|run across the path|
+||_NoclipMode_|_RealityMode_|
+|---|---|---|
+|_purpose_|study the level, search for invisible or fake objects|run across the path, reach the goal|
+|_movement_|free movement in x, y, z axis|walk, sprint, crouch and jump|
+|_gravity_|no|yes|
+|_collisions_|no|yes|
+|_duration_|limited|unlimited|
+|_visuals_|digital / wireframe|pseudo-realistic|
 
 # Interfaces
 > Wireframes and interface function description.

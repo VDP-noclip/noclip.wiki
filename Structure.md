@@ -12,7 +12,6 @@ Between each level there is a narrative section, a short "walking simulator" par
 Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
 ## Area_1
-Basic movement tutorial
 #### Puzzle_1_01
 #### Puzzle_1_02
 #### Puzzle_1_03

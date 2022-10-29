@@ -4,7 +4,7 @@ But what if you could access all there is in the game world? What if, instead of
 
 # Game
 ### Game logline
-**NOCLIP** is an experimental game in which you have to “noclip” through the levels in order to discover the secret path that will lead you to your goal.
+**NOCLIP** is an experimental game in which you “noclip” through the map to discover the secret path that will lead you to your goal.
 
 ### Genre
 * puzzle
@@ -22,14 +22,9 @@ The goal of each level is to get to an unreachable place (e.g., a suspended plat
 * meta-narrative
 
 ### Why is it fun?
-* Pleasure of discovering
-* Surprises
-* Curiosity
-* Patterns
-* Speed
-* Problem-solving
-* Skills
-
+* _Pleasure of discovering:_ driven by curiosity, you will be surprised not only in the game experience, but also in the meta-game experience.
+* _Problem-solving:_ our brain loves to find patterns and elaborate solutions. This is what will happen in a new experimental way.
+* _Challenge:_ you will need to develop speed and memory skills to perform in the puzzles.
 
 # Target audience
 ### Platforms

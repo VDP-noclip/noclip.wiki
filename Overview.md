@@ -24,7 +24,7 @@ The goal of each level is to get to an unreachable place (e.g., a suspended plat
 ### Why is it fun?
 * _Pleasure of discovering:_ driven by curiosity, you will be surprised not only in the game experience, but also in the meta-game experience.
 * _Problem-solving:_ our brain loves to find patterns and elaborate solutions. This is what will happen in a new experimental way.
-* _Challenge:_ you will need to develop speed and memory skills to perform in the puzzles.
+* _Challenge:_ you will need to develop speed and memory skills to perform your solutions to the puzzles.
 
 # Target audience
 ### Platforms

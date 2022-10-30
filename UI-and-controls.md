@@ -1,6 +1,6 @@
 # Controls
 
-### Keyboard
+### Key bindings
 |Action|Keyboard and mouse|Gamepad|
 |---|---|---|
 |move forward|W|left stick up|
@@ -12,3 +12,5 @@
 |sprint|SHIFT|RT|
 |noclip|E|LT|
 |look|mouse|right stick|
+
+### UI

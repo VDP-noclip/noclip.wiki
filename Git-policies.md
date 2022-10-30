@@ -18,6 +18,10 @@ In addition, there is a `main` branch that we use to "publish" our code when we 
 
 \* For the `main` and `develop` branches we have no status checks in the restrictions. It would be nice to implement one Github action with a Linter, and another one that checks if the project builds.
 
+## Labels
+
+PRs and issues _must_ be labeled. For each PR/issue, state clearly which kind of features have been worked on.
+
 ## PRs
 
 Some comments on PRs

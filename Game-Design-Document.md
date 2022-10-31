@@ -1,4 +1,4 @@
-Welcome to the official **noclip**'s Design Document!
+Welcome to the official **NOCLIP**'s Design Document!
 
 In each section, you'll find useful information about our goal, our current progress, and what to expect.
 
@@ -13,8 +13,10 @@ In each section, you'll find useful information about our goal, our current prog
 - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
 
 ### Authors
-* Samuele Castiglia
-* Alessio De Nicolò
-* Stefano Fossati
-* Nicola Ischia
-* Maurizio Vetere
+|Name|Role|
+|---|---|
+|Samuele Castiglia|developer|
+|Alessio De Nicolò|designer|
+|Stefano Fossati|developer|
+|Nicola Ischia|developer|
+|Maurizio Vetere|developer|

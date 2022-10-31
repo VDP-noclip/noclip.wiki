@@ -1,6 +1,4 @@
-Welcome to the official **NOCLIP**'s Design Document!
-
-In each section, you'll find useful information about our goal, our current progress, and what to expect.
+Welcome to the **NOCLIP**'s Design Document!
 
 ### Index
 - [Introduction](https://github.com/VDP-noclip/noclip/wiki/Introduction)

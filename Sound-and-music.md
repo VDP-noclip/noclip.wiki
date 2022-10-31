@@ -6,18 +6,10 @@
 ### In-game
 
 # Music
-
-### Menu
-...
-
-### Area 1
-...
-
-### Interlude 1
-...
-
-### Area 2
-...
-
-### Interlude 2
-...
+|Where|Music|
+|---|---|
+|Menu||
+|Area_1||
+|Interlude_1||
+|Ending||
+|Credits||

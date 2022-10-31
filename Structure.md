@@ -12,6 +12,16 @@ Between each level there is a narrative section, a short "walking simulator" par
 Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
 
+`noclip`  
+└─`Area_1`  
+│  └─`Puzzle_1_01`  
+│  └─`Puzzle_1_02`  
+│  └─`Puzzle_1_03`  
+│  
+└─`Area_2`  
+
+
+
 # Levels and puzzles
 |Area_1|what happens|
 |---|---|

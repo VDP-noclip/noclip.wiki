@@ -1,8 +1,17 @@
 # Level structure
-The game is made of levels.  
-Every level has a savepoint at the beginning.  
-Every level is made of puzzles.  
-Every puzzle has a savepoint.  
+
+`noclip`  
+└─`Areas`  
+│    └─`Puzzles`   
+│  
+└─`Interludes`  
+│  
+└─`Ending`
+
+The game is made of _n_ areas.  
+Every area is made of puzzles.  
+Every area has a savepoint at the beginning.  
+Every puzzle has a savepoint at the beginning.  
 
 If you fall down, you respawn at the last puzzle savepoint.  
 If you are in NoclipMode and don't return in time to your body, it's game over. You respawn at the beginning of the level.
@@ -10,16 +19,6 @@ If you are in NoclipMode and don't return in time to your body, it's game over. 
 
 Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
 Narrative sections are also relaxing and give to the game a more dynamic rhythm.
-
-
-`noclip`  
-└─`Area_1`  
-│  └─`Puzzle_1_01`  
-│  └─`Puzzle_1_02`  
-│  └─`Puzzle_1_03`  
-│  
-└─`Area_2`  
-
 
 
 # Levels and puzzles

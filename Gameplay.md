@@ -7,7 +7,7 @@ To solve the puzzles you need to activate the NoclipMode first, and then perform
 
 ||_NoclipMode_|_RealityMode_|
 |---|---|---|
-|_purpose_|study the level, search for invisible or fake objects|run across the path, reach the goal|
+|_purpose_|study the level, search for invisible or intangible objects|run across the path, reach the goal|
 |_movement_|free movement in x, y, z axis|walk, sprint, crouch and jump|
 |_gravity_|no|yes|
 |_collisions_|no|yes|

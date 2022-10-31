@@ -3,7 +3,6 @@
   - [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
-  - [Structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
   - [UI and controls](https://github.com/VDP-noclip/noclip/wiki/UI-and-controls)
   - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
   - [Sound and music](https://github.com/VDP-noclip/noclip/wiki/Sound-and-music)

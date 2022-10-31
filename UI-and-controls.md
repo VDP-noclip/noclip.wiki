@@ -1,5 +1,8 @@
-# Controls
+# UI
+### Flowchart
+Shows all areas and screens needed.
 
+# Controls
 ### Key bindings
 |Action|Keyboard and mouse|Gamepad|
 |---|---|---|
@@ -12,5 +15,3 @@
 |sprint|SHIFT|RT|
 |noclip|E|LT|
 |look|mouse|right stick|
-
-### UI

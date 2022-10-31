@@ -32,7 +32,7 @@ In order to complete each puzzle, the player has to reach a specific point.
 
 # Challenge
 
-# Level structure
+# Structure
 
 `noclip`  
 └─`Areas`  
@@ -40,7 +40,9 @@ In order to complete each puzzle, the player has to reach a specific point.
 │  
 └─`Interludes`  
 │  
-└─`Ending`
+└─`Ending`  
+│  
+└─`Credits`
 
 The game is made of _n_ areas.  
 Every area is made of puzzles.  

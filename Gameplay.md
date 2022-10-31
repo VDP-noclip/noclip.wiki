@@ -16,6 +16,14 @@
 # Rules
 > With a prototype, rules become easier to describe.
 
+The game is made of _n_ areas.  
+Every area is made of puzzles.  
+Every area has a savepoint at the beginning.  
+Every puzzle has a savepoint at the beginning.  
+
+If you fall down, you respawn at the last puzzle savepoint.  
+If you are in NoclipMode and don't return in time to your body, it's game over. You respawn at the beginning of the level.
+
 # Winning conditions
 |Action|Result|What happens?|
 |---|---|---|
@@ -42,20 +50,10 @@ In order to complete each puzzle, the player has to reach a specific point.
 │  
 └─`Ending`  
 │  
-└─`Credits`
-
-The game is made of _n_ areas.  
-Every area is made of puzzles.  
-Every area has a savepoint at the beginning.  
-Every puzzle has a savepoint at the beginning.  
-
-If you fall down, you respawn at the last puzzle savepoint.  
-If you are in NoclipMode and don't return in time to your body, it's game over. You respawn at the beginning of the level.
-
+└─`Credits`  
 
 Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
 Narrative sections are also relaxing and give to the game a more dynamic rhythm.
-
 
 # Levels and puzzles
 |Area_1|what happens|
@@ -81,7 +79,5 @@ Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
 |Interlude_2|what happens|
 |---|---|
-
-
 
 # Editor

@@ -1,5 +1,9 @@
 # Game mechanics
-> Core gameplay description.
+Your objective is solve the puzzles and continue your journey.  
+To complete each puzzle, you have to reach a specific point through completing a platform path.  
+In the puzzles there are invisible or intangible elements.  
+To solve the puzzles you need to activate the NoclipMode first, and then perform the solution.
+
 
 ||_NoclipMode_|_RealityMode_|
 |---|---|---|
@@ -10,11 +14,10 @@
 |_duration_|limited|unlimited|
 |_visuals_|digital / wireframe|pseudo-realistic|
 
-# Interfaces
-> Wireframes and interface function description.
-
-# Rules
+### Rules
 > With a prototype, rules become easier to describe.
+
+ 
 
 The game is made of _n_ areas.  
 Every area is made of puzzles.  
@@ -24,14 +27,22 @@ Every puzzle has a savepoint at the beginning.
 If you fall down, you respawn at the last puzzle savepoint.  
 If you are in NoclipMode and don't return in time to your body, it's game over. You respawn at the beginning of the level.
 
-# Winning conditions
+
+
+
+# Interfaces
+> Wireframes and interface function description.
+
+
+
+
+
+### Winning conditions
 |Action|Result|What happens?|
 |---|---|---|
 |reach the goal|puzzle resolved|you can go to the next puzzle|
 
-In order to complete each puzzle, the player has to reach a specific point.
-
-# Losing conditions
+### Losing conditions
 |Action|Result|What happens?|
 |---|---|---|
 |fall down|respawn|restart the puzzle|

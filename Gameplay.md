@@ -40,9 +40,6 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 In the puzzles there are invisible or intangible elements.  
 To solve the puzzles you need to activate the NoclipMode first, and then perform the solution.
 
-Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
-Narrative sections are also relaxing and give to the game a more dynamic rhythm.
-
 ## Winning conditions
 |Action|Result|What happens?|
 |---|---|---|
@@ -71,6 +68,10 @@ The game is minimalistic.
 |Challenge|Examples|
 |---|---|
 |memory|memorize a long path to reach the goal|
+
+# Interludes
+Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
+Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
 # Structure
 ## General structure

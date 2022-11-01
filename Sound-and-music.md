@@ -2,7 +2,7 @@
 ...
 
 # Sound
-### Menus
+## Menus
 |Action|Sound|
 |---|---|
 |hover||
@@ -11,7 +11,7 @@
 |enter||
 |pause||
 
-### In-game
+## In-game
 |Action|Sound|
 |---|---|
 |jump||

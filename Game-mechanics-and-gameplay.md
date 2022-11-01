@@ -1,4 +1,7 @@
 # Game mechanics
+|Game mechanic|Explanation|
+|---|---|
+|level puzzle
 Your objective is solve the puzzles and continue your journey.  
 To complete each puzzle, you have to reach a specific point through completing a platform path.  
 In the puzzles there are invisible or intangible elements.  

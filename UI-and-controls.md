@@ -1,5 +1,5 @@
 # UI
-### Flowchart
+## Flowchart
 > Shows all areas and screens needed.
 
 |Where||
@@ -10,11 +10,11 @@
 |Pause||
 |Credits||
 
-### Typography
+## Typography
 > fonts and typography
 
 # Controls
-### Key bindings
+## Key bindings
 |Action|Keyboard and mouse|Gamepad|
 |---|---|---|
 |move forward|W|left stick up|

@@ -1,5 +1,5 @@
 # Objective
-Your objective is to solve the all the puzzles in order to progress the game.  
+Your objective is to progress the game by solving all the puzzles.
 
 # Game mechanics
 |Game mechanic|Explanation|
@@ -17,7 +17,8 @@ To complete each puzzle, you have to reach a specific point through completing a
 In the puzzles there are invisible or intangible elements.  
 To solve the puzzles you need to activate the NoclipMode first, and then perform the solution.
 
-
+### Core mechanic
+Switch between RealityMode (default mode) and NoclipMode
 ||_NoclipMode_|_RealityMode_|
 |---|---|---|
 |_purpose_|study the level, search for invisible or intangible objects|run across the paths, complete the puzzles|

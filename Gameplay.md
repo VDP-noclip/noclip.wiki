@@ -5,42 +5,50 @@ Your objective is to progress the game by solving all the puzzles.
 |Game mechanic|Explanation|
 |---|---|
 |first-person|you can look around, walk, jump, sprint and crouch|
-|platforms|you can move on |
-|NoclipMode||
 |area-puzzles structure|each area is made of multiple puzzles|
-|savepoints|Every area has a savepoint at the beginning. Every puzzle has a savepoint at the beginning.|
-|fall down|you restart the puzzle from the last savepoint|
-|game over|you restart the entire area|
+|reality paths|you can see them and move on them|
+|invisible paths|you cannot see them but you can move on them|
+|intangible paths|you can see them but you cannot move on them|
+|goal|to complete each puzzle, you have to reach a specific point by completing a platform path|
+|NoclipMode|to reach the goal, you need to use the NoclipMode to see invisible and intangible paths and objects inside the puzzle|
+|savepoints|there is a savepoint in each puzzle|
+|respawn|when you fall you restart the puzzle from the last savepoint|
+|game over|if you are in NoclipMode and don't return in time to your body, you restart the entire area (from the savepoint of the first puzzle)|
 
-### Core mechanic
+## Core mechanic
 The thing that makes **NOCLIP** unique is the switch between RealityMode (default mode) and NoclipMode.
 
 ||_RealityMode_|_NoclipMode_|
 |---|---|---|
 |_purpose_|run across the paths, complete the puzzles|study the level, search for invisible or intangible objects|
+|what you see|normal objects, intangible objects|normal objects, invisible objects, intangible objects, error objects|
 |_movement_|walk, sprint, crouch and jump|free movement in x, y, z axis|
 |_gravity_|yes|no|
 |_collisions_|yes|no|
 |_duration_|unlimited|limited|
 |_visuals_|pseudo-realistic|digital / wireframe|
 
+## Objects
+||normal objects|invisible objects|intangible objects|error objects|
+|---|---|---|---|---|
+|_visibility_|yes|no|yes|no|
+|_tangibility_|yes|yes|no|no|
+|_purpose_|give you a safe place to stay and move|platforming without seeing where you step on|hide passages or trap you|increase difficulty in NoclipMode|
+|_example_|a normal floor|an invisible platform|a trap on the floor in which you fall into|a big mesh that obscures your visual|
 
-If you fall down, you respawn at the last puzzle savepoint.  
-If you are in NoclipMode and don't return in time to your body, it's game over. You respawn at the beginning of the level.
 
-To complete each puzzle, you have to reach a specific point through completing a platform path.  
 In the puzzles there are invisible or intangible elements.  
 To solve the puzzles you need to activate the NoclipMode first, and then perform the solution.
 
 Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
 Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
-### Winning conditions
+## Winning conditions
 |Action|Result|What happens?|
 |---|---|---|
 |reach the goal|puzzle resolved|you can go to the next puzzle|
 
-### Losing conditions
+## Losing conditions
 |Action|Result|What happens?|
 |---|---|---|
 |fall down|respawn|restart the puzzle|
@@ -65,7 +73,7 @@ The game is minimalistic.
 |memory|memorize a long path to reach the goal|
 
 # Structure
-### General structure
+## General structure
 `noclip`  
 └─`Areas`  
 │    └─`Puzzles`   
@@ -76,7 +84,7 @@ The game is minimalistic.
 │  
 └─`Ending`  
 
-### In-depth structure
+## In-depth structure
 |Area_1|what happens|
 |---|---|
 |Puzzle_1_01||

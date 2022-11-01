@@ -1,7 +1,14 @@
 # Game mechanics
 |Game mechanic|Explanation|
 |---|---|
-|level puzzle
+|first-person|you can look around, walk, jump, sprint and crouch|
+|platforms|you can move on |
+|NoclipMode||
+|area-puzzles structure|each area is made of multiple puzzles|
+|savepoints|you restart the puzzle|
+|game over|you restart the area|
+
+
 Your objective is solve the puzzles and continue your journey.  
 To complete each puzzle, you have to reach a specific point through completing a platform path.  
 In the puzzles there are invisible or intangible elements.  
@@ -18,8 +25,6 @@ To solve the puzzles you need to activate the NoclipMode first, and then perform
 |_visuals_|digital / wireframe|pseudo-realistic|
 
 ### Rules
-The game is made of _n_ areas.  
-Every area is made of puzzles.  
 Every area has a savepoint at the beginning.  
 Every puzzle has a savepoint at the beginning.  
 

@@ -7,7 +7,7 @@ To solve the puzzles you need to activate the NoclipMode first, and then perform
 
 ||_NoclipMode_|_RealityMode_|
 |---|---|---|
-|_purpose_|study the level, search for invisible or intangible objects|run across the path, reach the goal|
+|_purpose_|study the level, search for invisible or intangible objects|run across the paths, complete the puzzles|
 |_movement_|free movement in x, y, z axis|walk, sprint, crouch and jump|
 |_gravity_|no|yes|
 |_collisions_|no|yes|
@@ -15,10 +15,6 @@ To solve the puzzles you need to activate the NoclipMode first, and then perform
 |_visuals_|digital / wireframe|pseudo-realistic|
 
 ### Rules
-> With a prototype, rules become easier to describe.
-
- 
-
 The game is made of _n_ areas.  
 Every area is made of puzzles.  
 Every area has a savepoint at the beginning.  
@@ -27,14 +23,16 @@ Every puzzle has a savepoint at the beginning.
 If you fall down, you respawn at the last puzzle savepoint.  
 If you are in NoclipMode and don't return in time to your body, it's game over. You respawn at the beginning of the level.
 
+Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
+Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 
 
-
-# Interfaces
-> Wireframes and interface function description.
-
-
-
+The game is minimalistic.
+|Rules|
+|---|
+|All in first-person, no cut-scenes, no forced scripted events. You are always in control of the avatar.|
+|No map or minimap|
+|No experience points or collectibles|
 
 
 ### Winning conditions
@@ -55,7 +53,7 @@ If you are in NoclipMode and don't return in time to your body, it's game over. 
 |memory|memorize a long path to reach the goal|
 
 # Structure
-
+### General structure
 `noclip`  
 └─`Areas`  
 │    └─`Puzzles`   
@@ -66,10 +64,7 @@ If you are in NoclipMode and don't return in time to your body, it's game over. 
 │  
 └─`Ending`  
 
-Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
-Narrative sections are also relaxing and give to the game a more dynamic rhythm.
-
-# Levels and puzzles
+### In-depth structure
 |Area_1|what happens|
 |---|---|
 |Puzzle_1_01||
@@ -95,3 +90,6 @@ Narrative sections are also relaxing and give to the game a more dynamic rhythm.
 |---|---|
 
 # Editor
+
+# Interfaces
+> Wireframes and interface function description.

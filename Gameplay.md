@@ -1,3 +1,6 @@
+# Objective
+Your objective is to solve the all the puzzles in order to progress the game.  
+
 # Game mechanics
 |Game mechanic|Explanation|
 |---|---|
@@ -9,7 +12,7 @@
 |game over|you restart the area|
 
 
-Your objective is solve the puzzles and continue your journey.  
+
 To complete each puzzle, you have to reach a specific point through completing a platform path.  
 In the puzzles there are invisible or intangible elements.  
 To solve the puzzles you need to activate the NoclipMode first, and then perform the solution.

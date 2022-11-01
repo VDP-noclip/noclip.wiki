@@ -1,6 +1,6 @@
 Welcome to the **NOCLIP**'s Design Document!
 
-### Index
+## Index
   - [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
   - [Game mechanics](https://github.com/VDP-noclip/noclip/wiki/Game-mechanics)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
@@ -11,7 +11,7 @@ Welcome to the **NOCLIP**'s Design Document!
   - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
   - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 
-### Authors
+## Authors
 |Name|Role|
 |---|---|
 |Samuele Castiglia|developer|

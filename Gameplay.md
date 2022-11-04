@@ -31,3 +31,4 @@ The game is minimalistic.
 |Challenge|Examples|
 |---|---|
 |memory|memorize a long path to reach the goal|
+|progression|puzzles become more and more difficult|

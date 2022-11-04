@@ -1,7 +1,7 @@
 # Game mechanics
 |Game mechanic|Explanation|
 |---|---|
-|first-person|you can look around, walk, jump, sprint and crouch|
+|first-person|you can look around, run, walk and jump|
 |area-puzzles structure|each area is made of multiple puzzles|
 |reality paths|you can see them and move on them|
 |invisible paths|you cannot see them but you can move on them|

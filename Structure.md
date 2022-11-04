@@ -13,7 +13,7 @@ The game is made around three components: areas, puzzles and interludes.
 |Puzzles|Each area is made of puzzles involving the same theme but with increasing difficulty.|
 |Interludes|Between each area there is a narrative section, a short "walking simulator" break which introduces new game mechanics to the player. These narrative sections are more relaxing, making the game rhythm more dynamic and organic.|
 
-
+ ‎
 ## In-depth structure
 |Area_1|what happens|
 |---|---|

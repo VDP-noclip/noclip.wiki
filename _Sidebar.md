@@ -7,7 +7,7 @@
     - [Structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
   - [UI and controls](https://github.com/VDP-noclip/noclip/wiki/UI-and-controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
-  - [Aesthetics](https://github.com/VDP-noclip/noclip/wiki/Aesthetics)
+  - [Art](https://github.com/VDP-noclip/noclip/wiki/Aesthetics)
     - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
   - [Audio](https://github.com/VDP-noclip/noclip/wiki/Audio)
     - [Music](https://github.com/VDP-noclip/noclip/wiki/Music)

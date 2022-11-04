@@ -22,7 +22,6 @@
 |move backwards|S|left stick down|
 |move right|D|left stick right|
 |jump|SPACE|A|
-|crouch|CTRL|B|
-|sprint|SHIFT|RT|
+|walk|SHIFT|RT|
 |noclip|E|LT|
 |look|mouse|right stick|

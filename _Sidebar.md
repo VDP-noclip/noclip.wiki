@@ -5,7 +5,7 @@
     - [Mechanics](https://github.com/VDP-noclip/noclip/wiki/Mechanics)
     - [Objects](https://github.com/VDP-noclip/noclip/wiki/Objects)
     - [Structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
-  - [UI](https://github.com/VDP-noclip/noclip/wiki/UI-and-controls)
+  - [UI](https://github.com/VDP-noclip/noclip/wiki/UI)
   - [Controls](https://github.com/VDP-noclip/noclip/wiki/Controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
   - [Art](https://github.com/VDP-noclip/noclip/wiki/Aesthetics)

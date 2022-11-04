@@ -25,6 +25,7 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 |_duration_|unlimited|limited|
 |_visuals_|pseudo-realistic|digital / wireframe|
 
+‎‎‎‎‎‎ ‎
 ## Winning conditions
 |Action|Result|What happens?|
 |---|---|---|

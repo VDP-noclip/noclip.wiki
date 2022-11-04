@@ -12,6 +12,7 @@
 |respawn|when you fall you restart the puzzle from the last savepoint|
 |game over|if you are in NoclipMode and don't return in time to your body, you restart the entire area (from the savepoint of the first puzzle)|
 
+ ‎
 ## Core mechanic
 The thing that makes **NOCLIP** unique is the switch between RealityMode (default mode) and NoclipMode.
 
@@ -31,6 +32,7 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 |---|---|---|
 |reach the goal|puzzle resolved|you can go to the next puzzle|
 
+ ‎
 ## Losing conditions
 |Action|Result|What happens?|
 |---|---|---|

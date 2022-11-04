@@ -1,18 +1,23 @@
 Welcome to the **NOCLIP**'s Design Document!
 
 ## Index
-  - [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
-  - [Game mechanics](https://github.com/VDP-noclip/noclip/wiki/Game-mechanics)
+- [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
-    - [Game mechanics](https://github.com/VDP-noclip/noclip/wiki/Game-mechanics)
+    - [Mechanics](https://github.com/VDP-noclip/noclip/wiki/Mechanics)
     - [Objects](https://github.com/VDP-noclip/noclip/wiki/Objects)
     - [Structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
-  - [UI and controls](https://github.com/VDP-noclip/noclip/wiki/UI-and-controls)
+  - [UI](https://github.com/VDP-noclip/noclip/wiki/UI)
+  - [Controls](https://github.com/VDP-noclip/noclip/wiki/Controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
-  - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
-  - [Sound and music](https://github.com/VDP-noclip/noclip/wiki/Sound-and-music)
+  - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)
+    - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
+    - [Typography](https://github.com/VDP-noclip/noclip/wiki/Typography)
+  - [Audio](https://github.com/VDP-noclip/noclip/wiki/Audio)
+    - [Music](https://github.com/VDP-noclip/noclip/wiki/Music)
+    - [Sounds](https://github.com/VDP-noclip/noclip/wiki/Sounds)
   - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
-  - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
+  - [Release](https://github.com/VDP-noclip/noclip/wiki/Release)
+    - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 
 ## Authors
 |Name|Role|

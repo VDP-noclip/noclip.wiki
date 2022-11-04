@@ -10,6 +10,10 @@
 │  
 └─`Ending`  
 
+# Interludes
+Between each level there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player.  
+Narrative sections are also relaxing and give to the game a more dynamic rhythm.
+
 ## In-depth structure
 |Area_1|what happens|
 |---|---|

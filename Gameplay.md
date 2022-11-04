@@ -31,9 +31,3 @@ The game is minimalistic.
 |Challenge|Examples|
 |---|---|
 |memory|memorize a long path to reach the goal|
-
-
-# Editor
-
-# Interfaces
-> Wireframes and interface function description.

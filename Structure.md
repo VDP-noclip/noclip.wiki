@@ -9,9 +9,9 @@ The game is made around three components: areas, puzzles and interludes.
 
 |Component|Purpose|
 |---|---|
-|Areas|Each area has a distinct theme, a distinct gameplay depth, a progressive difficulty.|
-|Puzzles|Each area is made of puzzles. Puzzles of the same area involve the same gameplay .|
-|Interludes|Between each area there is a narrative section, a short "walking simulator" part which introduces new game mechanics to the player. Narrative sections are also relaxing and give to the game a more dynamic rhythm.|
+|Areas|Each area has a distinct theme, a distinct gameplay depth.|
+|Puzzles|Each area is made of puzzles involving the same theme but with increasing difficulty.|
+|Interludes|Between each area there is a narrative section, a short "walking simulator" break which introduces new game mechanics to the player. These narrative sections are more relaxing, making the game rhythm more dynamic and organic.|
 
 
 ## In-depth structure

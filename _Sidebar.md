@@ -9,7 +9,7 @@
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
   - [Aesthetics](https://github.com/VDP-noclip/noclip/wiki/Aesthetics)
     - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
-  - [Audio]()
+  - [Audio](https://github.com/VDP-noclip/noclip/wiki/Audio)
     - [Music](https://github.com/VDP-noclip/noclip/wiki/Music)
     - [Sounds](https://github.com/VDP-noclip/noclip/wiki/Sounds)
   - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)

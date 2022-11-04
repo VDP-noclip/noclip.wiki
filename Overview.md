@@ -1,4 +1,4 @@
-![noclip logo](https://imgur.com/a/hrftUxM)
+![logo](https://imgur.com/a/hrftUxM)
 
 # Vision
 Videogames are usually focused on the player's interaction limits: the places you can't reach, the doors you can't open, the objects you can't use.

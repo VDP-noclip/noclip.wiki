@@ -8,7 +8,7 @@
   - [UI](https://github.com/VDP-noclip/noclip/wiki/UI)
   - [Controls](https://github.com/VDP-noclip/noclip/wiki/Controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
-  - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Aesthetics)
+  - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)
     - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
     - [Typography]()
   - [Audio](https://github.com/VDP-noclip/noclip/wiki/Audio)

@@ -14,17 +14,6 @@ The goal of each level is to get to an unreachable place (e.g., a suspended plat
 |Unconventional level design|since the game lets you see 100% of the level, the challenge is all about spatial memory. Finding patterns and elaborating solutions become new experimental ways of playing|
 |Meta-narrative|the gap between game and reality becomes narrower and narrower as you keep playing. you will be surprised not only in the game experience, but also in the meta-game experience|
 
-## Winning conditions
-|Action|Result|What happens?|
-|---|---|---|
-|reach the goal|puzzle resolved|you can go to the next puzzle|
-
-## Losing conditions
-|Action|Result|What happens?|
-|---|---|---|
-|fall down|respawn|restart the puzzle|
-|don't return to your body in time|game over|restart the entire area|
-
 # Approach
 The game is minimalistic.
 

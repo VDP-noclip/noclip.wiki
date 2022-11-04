@@ -24,3 +24,14 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 |_collisions_|yes|no|
 |_duration_|unlimited|limited|
 |_visuals_|pseudo-realistic|digital / wireframe|
+
+## Winning conditions
+|Action|Result|What happens?|
+|---|---|---|
+|reach the goal|puzzle resolved|you can go to the next puzzle|
+
+## Losing conditions
+|Action|Result|What happens?|
+|---|---|---|
+|fall down|respawn|restart the puzzle|
+|don't return to your body in time|game over|restart the entire area|

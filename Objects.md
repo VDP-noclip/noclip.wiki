@@ -16,4 +16,11 @@ To reach the best spot between predictability and unpredictability, the game let
 |platform|.|green|
 
 # Feedbacks
-...
+You have different feedback depending on the type of object you are interacting with.
+
+|object|interaction|audio feedback|video feedback|
+|---|---|---|---|
+|normal object|stepping on|normal footsteps||
+|invisible objects|stepping on|special footsteps||
+||stepping on the edge|no footsteps||
+|invisible wall|crash|||

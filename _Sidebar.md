@@ -2,6 +2,7 @@
 - [Game design document](https://github.com/VDP-noclip/noclip/wiki/Game-Design-Document)
   - [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
+    - [Game mechanics](https://github.com/VDP-noclip/noclip/wiki/Game-mechanics)
     - [Structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
   - [UI and controls](https://github.com/VDP-noclip/noclip/wiki/UI-and-controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)

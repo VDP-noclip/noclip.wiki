@@ -1,7 +1,9 @@
 # Controls
-gfsgfdgfdgdf
+Controls 
 
-‏‏‎ ‎
+
+‏‏‎# Keybinds
+
 ## Reality
 |Action|Keyboard + mouse|Gamepad|
 |---|---|---|

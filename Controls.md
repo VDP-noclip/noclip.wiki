@@ -1,9 +1,8 @@
 # Controls
-Controls 
+Controls are fast and responsive.
 
 
 ‏‏‎# Keybinds
-
 ## Reality
 |Action|Keyboard + mouse|Gamepad|
 |---|---|---|

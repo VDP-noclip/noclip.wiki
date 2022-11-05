@@ -1,1 +1,2 @@
-.,
+- [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
+- [UI](https://github.com/VDP-noclip/noclip/wiki/UI)

@@ -27,8 +27,6 @@ The game is minimalistic.
 |No maps or minimaps|
 |No experience points or collectibles|
 |No enemies|
-|No time limits to the completion of puzzles in RealityMode|
-||
 
  ‎
 # Challenge

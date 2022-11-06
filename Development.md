@@ -1,7 +1,36 @@
-> In this page, we will describe some of our main components and the structure of the Unity project.
+This page will describe some of our main components and the structure of the Unity project.
 
-# Code
+# Handling noclip 
 
-# TODO
-Report this figma image in the Wiki as soon as we have finalized the decisions.
-![image](https://user-images.githubusercontent.com/36990714/196474428-9dc05a69-6966-4b31-9641-21eb619f2fc5.png)
+## Noclip objects
+
+Each noclip object has the following characteristics:
+
+1. The _NoclipObject_ tag
+2. A component script that inherits from `BaseNoclipObjectController.cs`
+3. The components script must implement the `Noclip()` function, which switches from noclip mode to normal mode, and vice-versa
+
+## Noclip manager
+
+We rely on the `NoclipManager.cs` sc enable/disable noclip mode. This script is a component of `AllPlayer` prefab, but in the future it could be given to an empty object in the scene.
+
+The roles of this component are the following.
+
+**Storing a reference to all the noclip objects**
+
+This class has a reference to all the noclip objects.
+
+**Enable/Disable Noclip mode**
+
+Using the reference to the noclip objects, it can loop over all of them and call their Noclip method, which make them switch between normal mode and noclip mode
+
+**Understand noclip status**
+
+- It stores the booleans which tell the game if the player can switch into noclip mode or exit from noclip mode. 
+- It stores a boolean that tells the game if we are in noclip mode or not
+
+## How to add a new noclip object?
+
+This is easy, add a new prefab that respects the characteristics of a noclip object (the ones detailed above) and drag the prefab into the scene. 
+
+In particular, to implement a noclip object with a mode that is not present in the code (e.g., an object with a hole?), you must implement a child of `BaseNoclipObjectController.cs` and give it to an object with the `NoclipObject` tag!

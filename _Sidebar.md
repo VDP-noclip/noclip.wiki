@@ -4,7 +4,7 @@
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
     - [Mechanics](https://github.com/VDP-noclip/noclip/wiki/Mechanics)
     - [Objects](https://github.com/VDP-noclip/noclip/wiki/Objects)
-    - [Level structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
+    - [Level structure](https://github.com/VDP-noclip/noclip/wiki/Level-structure)
   - [Controls](https://github.com/VDP-noclip/noclip/wiki/Controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
   - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)

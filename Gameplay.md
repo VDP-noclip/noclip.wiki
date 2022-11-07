@@ -26,5 +26,6 @@ The game is minimalistic.
 |No enemies|
 
  
+ 
 ## Gameplay loop
 ![image](https://user-images.githubusercontent.com/115568998/200354748-422acdf5-2ed1-4369-974c-61ffe3a0f066.png)

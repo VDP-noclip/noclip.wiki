@@ -38,3 +38,7 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 |---|---|---|
 |fall down|respawn|restart the puzzle|
 |don't return to your body in time|game over|restart the entire area|
+
+ ‎
+## Gameplay loop
+![image](https://user-images.githubusercontent.com/115568998/200354748-422acdf5-2ed1-4369-974c-61ffe3a0f066.png)

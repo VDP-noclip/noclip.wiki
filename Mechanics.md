@@ -44,4 +44,5 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 ||
 |---|
 |You can reach the goal only in RealityMode|
-|You cannot activate the NoclipMode more than one time per loop|
+|You can activate the NoclipMode only once per loop|
+|You cannot save the game when you want. The game saves only at savepoints|

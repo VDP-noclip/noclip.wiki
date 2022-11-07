@@ -15,26 +15,26 @@ The game is made around three components: areas, puzzles and interludes.
 
  ‎
 ## In-depth structure
-|Area_1|what happens|
+|Area_1|Movement and objects tutorial|
 |---|---|
-|Puzzle_1_01||
-|Puzzle_1_02||
-|Puzzle_1_03||
-|Puzzle_1_04||
-|Puzzle_1_05||
-|Puzzle_1_06||
+|Puzzle_1-01|Look, run, bridges|
+|Puzzle_1-02|Jump, suspended platforms|
+|Puzzle_1-03|Walk|
+|Puzzle_1-04|etc|
+|Puzzle_1-05|etc|
+|Puzzle_1-06|etc|
 
-|Interlude_1|what happens|
+|Interlude_1|NoclipMode is presented|
 |---|---|
 
-|Area_2|what happens|
+|Area_2|NoclipMode tutorial|
 |---|---|
-|Puzzle_2_01||
-|Puzzle_2_02||
-|Puzzle_2_03||
-|Puzzle_2_04||
-|Puzzle_2_05||
-|Puzzle_2_06||
+|Puzzle_2-01|invisible bridge|
+|Puzzle_2-02|invisible platforms|
+|Puzzle_2-03|invisible wall|
+|Puzzle_2-04|etc|
+|Puzzle_2-05|etc|
+|Puzzle_2-06|etc|
 
 |Interlude_2|what happens|
 |---|---|

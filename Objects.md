@@ -12,9 +12,9 @@ To reach the best spot between predictability and unpredictability, the game let
 
 |invisible object|sound|color before|
 |---|---|---|
-|wall|.|red|
-|bridge|.|blue|
-|platform|.|green|
+|wall|-|red|
+|bridge|-|blue|
+|platform|-|green|
 
  ‎
 # Feedbacks
@@ -22,7 +22,7 @@ You have different feedback depending on the type of object you are interacting 
 
 |object|interaction|audio feedback|video feedback|
 |---|---|---|---|
-|normal object|stepping on|normal footsteps||
-|invisible objects|stepping on|special footsteps||
-||stepping on the edge|no footsteps||
-|invisible wall|crash|||
+|normal object|stepping on|normal footsteps|-|
+|invisible objects|stepping on|special footsteps|-|
+||stepping on the edge|no footsteps|-|
+|invisible wall|crash|crash sound|-|

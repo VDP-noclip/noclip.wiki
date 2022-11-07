@@ -13,7 +13,7 @@ The goal of each puzzle is to get to an unreachable place (e.g., a suspended pla
 |Unconventional level design|since the game lets you see 100% of the level, the challenge is all about spatial memory. Finding patterns and elaborating solutions become new experimental ways of playing|
 |Meta-narrative|the gap between game and reality becomes narrower and narrower as you keep playing. you will be surprised not only in the game experience, but also in the meta-game experience|
 
- ‎
+ 
 # Approach
 The game is minimalistic.
 
@@ -24,3 +24,7 @@ The game is minimalistic.
 |No maps or minimaps|
 |No experience points or collectibles|
 |No enemies|
+
+ 
+## Gameplay loop
+![image](https://user-images.githubusercontent.com/115568998/200354748-422acdf5-2ed1-4369-974c-61ffe3a0f066.png)

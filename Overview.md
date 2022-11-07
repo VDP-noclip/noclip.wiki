@@ -29,5 +29,10 @@ PC (Windows)
 Since the graphic style is intentionally retro, the game should run smoothly on every PC.
 
  ‎
-# Competitors
-|||
+# Market analysis
+|Videogames|
+|---|
+|Outer Wilds|
+|The Magic Circle|
+|Portal|
+|The Talos Principle|

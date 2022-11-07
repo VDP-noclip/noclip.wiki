@@ -1,5 +1,6 @@
 ![image](https://user-images.githubusercontent.com/115568998/200127803-458de02a-8f1b-4085-b7c8-9571f40aa7e1.png)
 
+ ‎
 Welcome to the **NOCLIP**'s Design Document!
 
 ## Index
@@ -20,7 +21,7 @@ Welcome to the **NOCLIP**'s Design Document!
   - [Release](https://github.com/VDP-noclip/noclip/wiki/Release)
     - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 
-
+ ‎
 ## Authors
 |Name|Role|
 |---|---|

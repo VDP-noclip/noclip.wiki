@@ -16,3 +16,11 @@ We want the players to feel empowered and overwhelmed, to discover the game in a
  ‎
 # Platforms
 PC (Windows)
+
+ ‎
+# System requirements
+Since the graphic style is intentionally retro, the game should run smoothly on every PC.
+
+ ‎
+# Competitors
+|||

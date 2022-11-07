@@ -15,7 +15,7 @@ We want the players to feel empowered and overwhelmed, to discover the game in a
 
  ‎
 # Look and feel
-Since the game is set in an atmospheric retro-futuristic setting, it looks like a game from the late 90s and early 2000s.
+**NOCLIP** is set in an atmospheric retro-futuristic world, so it looks like a game from the late 90s and early 2000s.
 
  ‎
 # Platforms

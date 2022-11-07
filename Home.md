@@ -2,13 +2,12 @@ Thanks for visiting our project!
 
 This wiki collects all the main documents of this project. Use the sidebar to navigate our wiki.
 
-- [Home](https://github.com/VDP-noclip/noclip/wiki)
 - [Game design document](https://github.com/VDP-noclip/noclip/wiki/Game-Design-Document)
   - [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
     - [Mechanics](https://github.com/VDP-noclip/noclip/wiki/Mechanics)
     - [Objects](https://github.com/VDP-noclip/noclip/wiki/Objects)
-    - [Structure](https://github.com/VDP-noclip/noclip/wiki/Structure)
+    - [Level structure](https://github.com/VDP-noclip/noclip/wiki/Level-structure)
   - [Controls](https://github.com/VDP-noclip/noclip/wiki/Controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
   - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)

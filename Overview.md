@@ -6,7 +6,8 @@ But what if you could access all there is in the game world? What if, instead of
 
  ‎
 # Design values
-We want the players to discover the game in an unusual way, splitting the experience in two phases: the gathering of knowledge and the interactive execution. This is because the game is about limits, and we want to alternate a sense of total freedom to a . The fun arises from the memory and platforming skills
+We want the players to discover the game in an unusual way, splitting the experience in two phases: the gathering of knowledge and the interactive execution. This is because the game is about limits, and we want to alternate a sense of total freedom to a more energetic but controlled movement. 
+We want the players to feel empowered and overwhelmed. We want them to perform a memory and platforming skills, dance
 
  ‎
 # Genre

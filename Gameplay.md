@@ -20,7 +20,7 @@ The game is minimalistic.
 ||
 |---|
 |All in first-person, no cut-scenes, no forced scripted events. You are always in control of the avatar.|
-|No verbous tutorials|
+|Silent tutorial|
 |No maps or minimaps|
 |No experience points or collectibles|
 |No enemies|

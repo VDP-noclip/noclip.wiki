@@ -1,3 +1,6 @@
+![image](https://user-images.githubusercontent.com/115568998/200127803-458de02a-8f1b-4085-b7c8-9571f40aa7e1.png)
+
+ ‎
 # Vision
 Videogames are usually focused on the player's interaction limits: the places you can't reach, the doors you can't open, the objects you can't use.
 But what if you could access all there is in the game world? What if, instead of interacting with the world, you had to acquire more and more knowledge about it?  

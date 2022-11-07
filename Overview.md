@@ -4,6 +4,9 @@ But what if you could access all there is in the game world? What if, instead of
 
 **NOCLIP** is an experimental 3D game in which you “noclip” through the map to discover the secret path that will lead you to your goal.   
 
+# Design values
+We want the players to discover the game in an unusual way, splitting the experience in two phases: the gathering of knowledge and the interactive execution. This is because the game is about limits, and we want to create a sense of total freedom to the possible knowledge at the cost of a memory and platform skill.
+
  ‎
 # Genre
 |puzzle|platformer|first-person|experimental|
@@ -12,12 +15,3 @@ But what if you could access all there is in the game world? What if, instead of
  ‎
 # Platforms
 PC (Windows)
-
- ‎
-# Market analysis
-|Game|Why|
-|---|---|
-|Outer Wilds||
-|The Magic Circle||
-|Portal||
-|The Beginner's Guide||

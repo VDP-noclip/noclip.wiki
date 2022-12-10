@@ -23,8 +23,8 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 |_movement_|walk, sprint, crouch and jump|free movement in x, y, z axis|
 |_gravity_|yes|no|
 |_collisions_|yes|no|
-|_duration_|unlimited|limited|
-|_visuals_|pseudo-realistic|digital / wireframe|
+|_duration_|limited|unlimited|
+|_visuals_|pseudo-realistic|digital / oniric / wireframe|
 
 ‎‎‎‎‎‎ ‎
 ## Winning conditions
@@ -34,15 +34,15 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 
  ‎
 ## Losing conditions
-|Action|Result|What happens?|
-|---|---|---|
-|fall down|respawn|restart the puzzle|
-|don't return to your body in time|game over|restart the entire area|
+|Action|What happens?|
+|---|---|
+|fall down|respawn: restart the puzzle|
+|don't complete the puzzle in time|respawn: restart the puzzle|
 
  ‎
 # Rules
 ||
 |---|
 |You can reach the goal only in RealityMode|
-|You can activate the NoclipMode only once per loop|
+|You can activate the NoclipMode only in a limited area around the checkpoint|
 |You cannot save the game when you want. The game saves only at savepoints|

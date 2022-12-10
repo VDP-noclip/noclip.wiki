@@ -7,7 +7,7 @@
 |_example_|a normal floor|an invisible platform|a trap on the floor in which you fall into|
 
  ‎
-# Patterns
+# Patterns (DISCARDED)
 To reach the best spot between predictability and unpredictability, the game lets you anticipate invisible objects thanks to visual and acoustic patterns. You can predict your next invisible obstacle by looking at the color of the previous visible object, or by listening to the sound of the invisible object itself.
 
 |invisible object|sound|color before|
@@ -15,9 +15,8 @@ To reach the best spot between predictability and unpredictability, the game let
 |wall|-|red|
 |bridge|-|blue|
 |platform|-|green|
-
  ‎
-# Feedbacks
+# Feedbacks (WIP)
 You have different feedback depending on the type of object you are interacting with.
 
 |object|interaction|audio feedback|video feedback|
@@ -26,3 +25,4 @@ You have different feedback depending on the type of object you are interacting 
 |invisible objects|stepping on|special footsteps|-|
 ||stepping on the edge|no footsteps|-|
 |invisible wall|crash|crash sound|-|
+

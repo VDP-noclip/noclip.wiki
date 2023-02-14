@@ -19,7 +19,7 @@ The thing that makes **NOCLIP** unique is the switch between RealityMode (defaul
 ||_RealityMode_|_NoclipMode_|
 |---|---|---|
 |_purpose_|run across the paths, complete the puzzles|study the level, search for invisible or intangible objects|
-|what you see|normal objects, intangible objects|normal objects, invisible objects, intangible objects, error objects|
+|_what you see_|normal objects, intangible objects|normal objects, invisible objects, intangible objects, error objects|
 |_movement_|walk, sprint, crouch and jump|free movement in x, y, z axis|
 |_gravity_|yes|no|
 |_collisions_|yes|no|

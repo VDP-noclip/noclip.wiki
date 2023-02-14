@@ -15,12 +15,11 @@ The goal of each puzzle is to get to an unreachable place (e.g., a suspended pla
 
  
 ## Approach
-The game is minimalistic.
+The game has a minimalistic approach.
 
 ||
 |---|
 |All in first-person, no cut-scenes, no forced scripted events. You are always in control of the avatar.|
-|Silent tutorial|
 |No maps or minimaps|
 |No experience points or collectibles|
 |No enemies|

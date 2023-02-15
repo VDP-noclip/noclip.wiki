@@ -3,5 +3,5 @@
 |---|---|
 |Menu||
 |Tutorial area||
-|Outside environment||
+|Main environment||
 |Temple||

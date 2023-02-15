@@ -1,6 +1,3 @@
-# References
-...
-
 # Music
 |Where|Music|
 |---|---|

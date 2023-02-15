@@ -2,7 +2,6 @@
 |Where|Music|
 |---|---|
 |Menu||
-|Area_1||
-|Interlude_1||
-|Ending||
-|Credits||
+|Tutorial area||
+|Outside environment||
+|Temple||

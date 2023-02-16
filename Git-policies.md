@@ -1,4 +1,4 @@
-These are our policies. They are automatically enforced with GitHub.
+This page explains our Git policies, branching system, release management, and some general guidelines on PRs.
 
 ## Workflow
 
@@ -6,17 +6,27 @@ No one like labels, but if we have to label the workflow we could say we follow 
 
 In practice, we will have short-lived `feature` branches that all go into a `develop` branch (the _trunk_). In the latter, therefore, we will frequently push changes reviewed via PRs. 
 
-In addition, there is a `main` branch that we use to "publish" our code when we believe we reached a stable version. For instance, when the demo is ready, or the final submission.
-
 ### Branches overview
 
 |Name|Role|Restrictions*|
 |---|---|---|
-|`main`| The working and 100% reviewed version of the code. There will be few commits on this branch.|Merge only via PRs, 4 reviewers needed.|
-|`develop`| The code we are developing. We expect this to work, but we are less strict than the main branch. There will be frequent PRs merged on this branch.|Merge only via PRs, 1 reviewer.|
+|`develop`| The code we are developing. We expect this to always work as we always make changes via PRs. There will be frequent PRs merged on this branch.|Merge only via PRs, 1 reviewer. A GitHub action checks if the code can be built on Windows. This is an optional check.|
 |`username/branch-name`| These are `feature` branches. Normally just one developer works on these branches. It could happen that more than one person will work on the same feature, but this could cause conflicts difficult to handle. This should be the exception, not the rule.|No restrictions! Rewrite history, mess things up, develop!|
 
-\* For the `main` and `develop` branches we have no status checks in the restrictions. It would be nice to implement one Github action with a Linter, and another one that checks if the project builds.
+## Releases (tags)
+We rely on git tags to mark a release.
+
+Given a commit on develop (let's say commit bb1f8e3), if the entire team agrees that the commit should be a new release of the game, we push a tag for that commit. 
+
+```
+git tag -a v1.1.2 9fceb02 -m "Tag for version 1.1.2"
+git push origin v1.1.2
+```
+
+Afterwards, we can use the tag to create a release on Git. 
+
+These tags correspond to the versions of the game that we publish on Itch.
+
 
 ## Labels
 

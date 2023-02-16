@@ -21,11 +21,12 @@ We want the players to feel both empowered and overwhelmed. We want them to disc
 
  ‎
 # Platforms
-PC (Windows)
+* Windows
+* MacOS
 
  ‎
 # System requirements
-Since the graphic style is intentionally retro, the game should run smoothly on every PC.
+There are no specific system requirements: the game runs smoothly on most of computers.
 
  ‎
 # Market analysis

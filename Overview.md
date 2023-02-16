@@ -21,8 +21,8 @@ We want the players to feel both empowered and overwhelmed. We want them to disc
 
  ‎
 # Platforms
-* Windows
-* MacOS
+|Wndows|MacOS|
+|---|---|
 
  ‎
 # System requirements

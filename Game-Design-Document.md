@@ -6,6 +6,7 @@
 Welcome to the **NOCLIP**'s Design Document!
 
 ## Index
+
   - [Overview](https://github.com/VDP-noclip/noclip/wiki/Overview)
   - [Gameplay](https://github.com/VDP-noclip/noclip/wiki/Gameplay)
     - [Mechanics](https://github.com/VDP-noclip/noclip/wiki/Mechanics)
@@ -16,12 +17,9 @@ Welcome to the **NOCLIP**'s Design Document!
   - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)
     - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
     - [UI](https://github.com/VDP-noclip/noclip/wiki/UI)
-  - [Audio](https://github.com/VDP-noclip/noclip/wiki/Audio)
-    - [Music](https://github.com/VDP-noclip/noclip/wiki/Music)
-    - [Sounds](https://github.com/VDP-noclip/noclip/wiki/Sounds)
+  - [Audio, music & sounds](https://github.com/VDP-noclip/noclip/wiki/Audio,-music-&-sounds)
   - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
-  - [Release](https://github.com/VDP-noclip/noclip/wiki/Release)
-    - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
+  - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 
  ‎
 ## Authors

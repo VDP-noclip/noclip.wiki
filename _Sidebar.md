@@ -14,7 +14,6 @@
     - [Music](https://github.com/VDP-noclip/noclip/wiki/Music)
     - [Sounds](https://github.com/VDP-noclip/noclip/wiki/Sounds)
   - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
-  - [Release](https://github.com/VDP-noclip/noclip/wiki/Release)
   - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 - [Git](https://github.com/VDP-noclip/noclip/wiki/Git)
   - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)

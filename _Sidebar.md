@@ -10,7 +10,7 @@
   - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)
     - [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
     - [UI](https://github.com/VDP-noclip/noclip/wiki/UI)
-  - [Audio, music & sounds](https://github.com/VDP-noclip/noclip/wiki/Audio)
+  - [Audio, music & sounds](https://github.com/VDP-noclip/noclip/wiki/Audio,-music-&-sounds)
   - [Development](https://github.com/VDP-noclip/noclip/wiki/Development)
   - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 - [Git](https://github.com/VDP-noclip/noclip/wiki/Git)

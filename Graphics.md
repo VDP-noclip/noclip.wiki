@@ -1,2 +1,1 @@
-- [Art and aesthetics](https://github.com/VDP-noclip/noclip/wiki/Art-and-aesthetics)
-- [UI](https://github.com/VDP-noclip/noclip/wiki/UI)
+![NOCLIP_screenshots](https://user-images.githubusercontent.com/115568998/218819261-c3b2898a-d401-4d9c-96b3-fe7d4718d033.jpg)

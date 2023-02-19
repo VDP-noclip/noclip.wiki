@@ -27,7 +27,7 @@ We want the players to feel both empowered and overwhelmed. We want them to disc
 
  ‎
 # System requirements
-There are no specific system requirements: the game runs smoothly on most of computers.
+There are no specific system requirements: the game runs smoothly on most computers.
 
  ‎
 # Market analysis

@@ -12,7 +12,7 @@ Welcome to the **NOCLIP**'s Design Document!
   - [Controls](https://github.com/VDP-noclip/noclip/wiki/Controls)
   - [Narrative](https://github.com/VDP-noclip/noclip/wiki/Narrative)
   - [Graphics](https://github.com/VDP-noclip/noclip/wiki/Graphics)
-  - [Audio, music & sounds](https://github.com/VDP-noclip/noclip/wiki/Audio,-music-&-sounds)
+  - [Music](https://github.com/VDP-noclip/noclip/wiki/Music)
   - [Video trailer](https://github.com/VDP-noclip/noclip/wiki/Video-trailer)
 
  ‎

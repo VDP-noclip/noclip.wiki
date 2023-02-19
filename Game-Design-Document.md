@@ -1,7 +1,5 @@
 ![noclip_logo_FINAL](https://user-images.githubusercontent.com/115568998/219373234-77d815c1-0852-468f-923c-6268f6df5613.png)
 
-![NOCLIP_screenshots](https://user-images.githubusercontent.com/115568998/218819261-c3b2898a-d401-4d9c-96b3-fe7d4718d033.jpg)
-
  ‎
 Welcome to the **NOCLIP**'s Design Document!
 

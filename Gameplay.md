@@ -11,7 +11,7 @@ The goal of each puzzle is to get to an unreachable place (e.g., a suspended pla
 |---|---|
 |_NoclipMode_|the pleasure of curiosity and discovery is reached by switching between two different but complementary gameplay dimensions|
 |Unconventional level design|since the game lets you see 100% of the level, the challenge is all about spatial memory. Finding patterns and elaborating solutions become new experimental ways of playing|
-|Meta-narrative|the gap between game and reality becomes narrower and narrower as you keep playing. you will be surprised not only in the game experience, but also in the meta-game experience|
+|Meta-narrative|the gap between game and reality becomes narrower and narrower as you keep playing. You will be surprised not only in the game experience, but also in the meta-game experience|
 
  
 ## Approach

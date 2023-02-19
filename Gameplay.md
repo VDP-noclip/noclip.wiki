@@ -23,9 +23,3 @@ The game has a minimalistic approach.
 |No maps or minimaps|
 |No experience points or collectibles|
 |No enemies|
-
- 
-## Gameplay loop
-The loop begins when you spawn (or respawn) and ends when you reach the goal or you fall down.
-
-![image](https://user-images.githubusercontent.com/115568998/200354748-422acdf5-2ed1-4369-974c-61ffe3a0f066.png)

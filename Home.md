@@ -16,7 +16,3 @@ This wiki collects all the main documents of this project. Use the sidebar to na
   - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)
   - [Git commands](https://github.com/VDP-noclip/noclip/wiki/Git-Commands)
   - [Git policies](https://github.com/VDP-noclip/noclip/wiki/Git-policies)
-- [Git](https://github.com/VDP-noclip/noclip/wiki/Git)
-  - [Git setup](https://github.com/VDP-noclip/noclip/wiki/Git-setup)
-  - [Git commands](https://github.com/VDP-noclip/noclip/wiki/Git-Commands)
-  - [Git policies](https://github.com/VDP-noclip/noclip/wiki/Git-policies)

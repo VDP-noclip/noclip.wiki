@@ -3,7 +3,7 @@ Your objective is to progress the game by solving all the puzzles, one at the ti
 
  ‎
 # Gameplay synopsis
-The goal of each puzzle is to get to an unreachable place (e.g., a suspended platform). In order to do this you have to activate the _NoclipMode,_ which lets you trascend your own body and move freely in every direction, clipping through walls and defying gravity. This will allow you to gather that knowledge of the level which would not be visible otherwise, spotting invisible bridges and platforms, hidden holes in the ground, secret shortcuts, etc… Once you are back to your body, if you manage to remember the invisible path you discovered in _NoclipMode,_ you can reach your goal. But you must hurry, because you have only a short amount of time to execute your platforming. Your time will be fully recovered at checkpoints.
+The goal of each puzzle is to get to an unreachable place (e.g., a suspended platform). In order to do this you have to activate the _NoclipMode,_ which lets you transcend your own body and move freely in every direction, clipping through walls and defying gravity. This will allow you to gather that knowledge of the level which would not be visible otherwise, spotting invisible bridges and platforms, hidden holes in the ground, secret shortcuts, etc… Once you are back to your body, if you manage to remember the invisible path you discovered in _NoclipMode,_ you can reach your goal. But you must hurry, because you have only a short amount of time to execute your platforming. Your time will be fully recovered at checkpoints.
 
  ‎
 ## Why is it fun?

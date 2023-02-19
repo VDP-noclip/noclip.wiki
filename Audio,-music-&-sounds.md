@@ -1,7 +1,7 @@
 # Music
 |Where|Music|
 |---|---|
-|Menu||
-|Tutorial area||
-|Main environment||
-|Temple||
+|Menu|stasis|
+|Tutorial area|voids|
+|Main environment|iteration|
+|Temple|faith|

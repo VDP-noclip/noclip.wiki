@@ -6,7 +6,7 @@
 |Main environment||
 |Temple||
 
-# Sound
+# Sounds
 ## Menus
 |Action|Sound|
 |---|---|
